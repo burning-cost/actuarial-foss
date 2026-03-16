@@ -24,10 +24,18 @@ If you have a package or know of a package that you would like to have included 
 
 ## Pricing
 - [insurancerating](https://github.com/MHaringa/insurancerating) - R-package for actuarial pricing.
+- [shap-relativities](https://github.com/burning-cost/shap-relativities) - Extract multiplicative rating relativities from gradient boosting models using SHAP values. Python.
+- [insurance-credibility](https://github.com/burning-cost/insurance-credibility) - Bühlmann-Straub credibility models for insurance experience rating. Python.
+- [insurance-whittaker](https://github.com/burning-cost/insurance-whittaker) - Whittaker-Henderson smoothing for insurance rating tables with REML lambda selection. Python.
+- [insurance-glm-tools](https://github.com/burning-cost/insurance-glm-tools) - GLM tooling for insurance: nested neural embeddings, factor clustering, territory banding. Python.
+- [insurance-interactions](https://github.com/burning-cost/insurance-interactions) - Automated GLM interaction detection using CANN, NID scoring, and SHAP interaction values. Python.
 
 ## Predictive Modeling
 - [sparklyr](https://github.com/sparklyr/sparklyr) - R interface for Apache Spark.
 - [double_lift](https://github.com/casact/double_lift) - Double Lift Charts in Python.
+- [insurance-conformal](https://github.com/burning-cost/insurance-conformal) - Conformal prediction intervals for Tweedie/Poisson insurance models. Python.
+- [insurance-causal](https://github.com/burning-cost/insurance-causal) - Double machine learning for causal inference in insurance pricing. Python.
+- [insurance-fairness](https://github.com/burning-cost/insurance-fairness) - Proxy discrimination auditing for insurance pricing models. Python.
 
 ## Catastrophe Modeling
 - [OasisLMF](https://github.com/OasisLMF/OasisLMF) Oasis - an open source catastrophe modeling framework.
@@ -57,6 +65,7 @@ If you have a package or know of a package that you would like to have included 
 ## General
 - [ActuaryUtilities.jl](https://github.com/JuliaActuary/ActuaryUtilities.jl) - A combination of convienent financial maths, risk measures, and insurance-related convenience functions.
 - [Loss Data Analytics](https://ewfrees.github.io/Loss-Data-Analytics/index.html) - An open text authored by the Actuarial community
+- [insurance-governance](https://github.com/burning-cost/insurance-governance) - PRA SS1/23-compliant model validation reports and model risk management for insurance pricing. Python.
 
 ## Documentation
 - [actuarialsymbol](https://ctan.org/pkg/actuarialsymbol?lang=en) - A LaTeX package for rendering actuarial notation.
@@ -68,6 +77,7 @@ If you have a package or know of a package that you would like to have included 
 - [NHTSA](https://www.nhtsa.gov/research-data/databases-and-software) - National Highway Traffic Safety Administration.
 - [raw_package](https://github.com/casact/raw_package) - Data package for R actuarial workshops.
 - [cellar](https://github.com/kasaai/cellar) - Data with terroir.
+- [insurance-datasets](https://github.com/burning-cost/insurance-datasets) - Synthetic UK motor insurance datasets with known data-generating process for model validation. Python.
 
 ## Communities
 
