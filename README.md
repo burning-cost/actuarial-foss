@@ -24,18 +24,20 @@ If you have a package or know of a package that you would like to have included 
 
 ## Pricing
 - [insurancerating](https://github.com/MHaringa/insurancerating) - R-package for actuarial pricing.
-- [shap-relativities](https://github.com/burning-cost/shap-relativities) - Extract multiplicative rating relativities from gradient boosting models using SHAP values. Python.
-- [insurance-credibility](https://github.com/burning-cost/insurance-credibility) - Bühlmann-Straub credibility models for insurance experience rating. Python.
+- [insurance-fairness](https://github.com/burning-cost/insurance-fairness) - FCA proxy discrimination auditing for insurance pricing models. Python.
+- [insurance-governance](https://github.com/burning-cost/insurance-governance) - PRA SS1/23 model validation reports and model risk management for insurance pricing. Python.
+- [insurance-causal](https://github.com/burning-cost/insurance-causal) - Double machine learning causal inference for insurance pricing. Python.
+- [insurance-conformal](https://github.com/burning-cost/insurance-conformal) - Conformal prediction intervals for Tweedie/Poisson insurance models. Python.
+- [insurance-monitoring](https://github.com/burning-cost/insurance-monitoring) - Model drift detection using PSI/CSI and A/E ratios for insurance pricing models. Python.
 - [insurance-whittaker](https://github.com/burning-cost/insurance-whittaker) - Whittaker-Henderson smoothing for insurance rating tables with REML lambda selection. Python.
-- [insurance-glm-tools](https://github.com/burning-cost/insurance-glm-tools) - GLM tooling for insurance: nested neural embeddings, factor clustering, territory banding. Python.
-- [insurance-interactions](https://github.com/burning-cost/insurance-interactions) - Automated GLM interaction detection using CANN, NID scoring, and SHAP interaction values. Python.
+- [insurance-telematics](https://github.com/burning-cost/insurance-telematics) - HMM-based telematics risk scoring for insurance pricing. Python.
+- [insurance-credibility](https://github.com/burning-cost/insurance-credibility) - Bühlmann-Straub credibility models for insurance experience rating. Python.
+- [insurance-frequency-severity](https://github.com/burning-cost/insurance-frequency-severity) - Sarmanov copula joint frequency-severity models for insurance pricing. Python.
+- [insurance-gam](https://github.com/burning-cost/insurance-gam) - Interpretable GAMs including EBM tariffs and Actuarial NAM for insurance pricing. Python.
 
 ## Predictive Modeling
 - [sparklyr](https://github.com/sparklyr/sparklyr) - R interface for Apache Spark.
 - [double_lift](https://github.com/casact/double_lift) - Double Lift Charts in Python.
-- [insurance-conformal](https://github.com/burning-cost/insurance-conformal) - Conformal prediction intervals for Tweedie/Poisson insurance models. Python.
-- [insurance-causal](https://github.com/burning-cost/insurance-causal) - Double machine learning for causal inference in insurance pricing. Python.
-- [insurance-fairness](https://github.com/burning-cost/insurance-fairness) - Proxy discrimination auditing for insurance pricing models. Python.
 
 ## Catastrophe Modeling
 - [OasisLMF](https://github.com/OasisLMF/OasisLMF) Oasis - an open source catastrophe modeling framework.
@@ -65,7 +67,6 @@ If you have a package or know of a package that you would like to have included 
 ## General
 - [ActuaryUtilities.jl](https://github.com/JuliaActuary/ActuaryUtilities.jl) - A combination of convienent financial maths, risk measures, and insurance-related convenience functions.
 - [Loss Data Analytics](https://ewfrees.github.io/Loss-Data-Analytics/index.html) - An open text authored by the Actuarial community
-- [insurance-governance](https://github.com/burning-cost/insurance-governance) - PRA SS1/23-compliant model validation reports and model risk management for insurance pricing. Python.
 
 ## Documentation
 - [actuarialsymbol](https://ctan.org/pkg/actuarialsymbol?lang=en) - A LaTeX package for rendering actuarial notation.
