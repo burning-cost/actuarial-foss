@@ -24,10 +24,22 @@ If you have a package or know of a package that you would like to have included 
 
 ## Pricing
 - [insurancerating](https://github.com/MHaringa/insurancerating) - R-package for actuarial pricing.
+- [insurance-credibility](https://github.com/burning-cost/insurance-credibility) - Bühlmann-Straub and Bayesian experience rating for portfolio credibility in Python.
+- [insurance-fairness](https://github.com/burning-cost/insurance-fairness) - Proxy discrimination auditing for insurance pricing under FCA Consumer Duty and Equality Act 2010.
+- [insurance-frequency-severity](https://github.com/burning-cost/insurance-frequency-severity) - Sarmanov copula joint frequency-severity modelling in Python.
+- [insurance-gam](https://github.com/burning-cost/insurance-gam) - EBM tariffs, Actuarial NAM, PIN, and exact Shapley values for interpretable insurance pricing.
+- [insurance-whittaker](https://github.com/burning-cost/insurance-whittaker) - Whittaker-Henderson smoothing with REML lambda selection for actuarial graduation.
 
 ## Predictive Modeling
 - [sparklyr](https://github.com/sparklyr/sparklyr) - R interface for Apache Spark.
 - [double_lift](https://github.com/casact/double_lift) - Double Lift Charts in Python.
+- [insurance-causal](https://github.com/burning-cost/insurance-causal) - Double Machine Learning causal inference with CatBoost nuisance models for insurance.
+- [insurance-conformal](https://github.com/burning-cost/insurance-conformal) - Conformal prediction intervals for Tweedie and Poisson insurance models.
+- [insurance-telematics](https://github.com/burning-cost/insurance-telematics) - Hidden Markov Model telematics risk scoring from trip sensor data.
+
+## Model Governance
+- [insurance-governance](https://github.com/burning-cost/insurance-governance) - Model risk management and validation reports for insurance models (PRA CP6/24, Solvency II).
+- [insurance-monitoring](https://github.com/burning-cost/insurance-monitoring) - Model drift detection using PSI/CSI, A/E ratios, and sequential testing for insurance models.
 
 ## Catastrophe Modeling
 - [OasisLMF](https://github.com/OasisLMF/OasisLMF) Oasis - an open source catastrophe modeling framework.
